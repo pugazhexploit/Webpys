@@ -161,8 +161,8 @@ pip install -r requirements.txt
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/webpys.git
-cd webpys
+git clone https://github.com/pugazhexploit/Webpys.git
+cd Webpys
 ```
 
 Create a virtual environment
@@ -482,8 +482,7 @@ print(result.normalized_target)
 
 # Running Tests
 
-```
-bash
+```bash
 cd my_library_project
 
 set PYTHONPATH=src
@@ -535,6 +534,12 @@ Cybersecurity Enthusiast • Ethical Hacker • Penetration Tester
 
 ---
 
+## Development Log
+
+- 2026-12-23: Cleaned up the README installation instructions and fixed the repository clone URL.
+
+---
+
 # License
 
 MIT License
@@ -546,45 +551,3 @@ MIT License
 If you find this project useful, consider giving it a ⭐ on GitHub and contributing through pull requests or issue reports.
 
 Happy Recon! 🚀
-````
-```
-   cd ./webpys
-```
-
-# create & activate venv (Linux / macOS)
-
-
-```
-python3 -m venv venv
-```
-
-
-```
-source venv/bin/activate
-```
-# or on Windows (PowerShell)
-```
-python -m venv venv
-```
-```
-.\venv\Scripts\Activate.ps1
-``` 
-#stall dependencies
-
- ```
-pip install --upgrade pip
-```
-
-```
-pip install -r requirements.txt
-```
-
-```  
-  python webpys.py
-  ```
-
-
-
-
-
- 
